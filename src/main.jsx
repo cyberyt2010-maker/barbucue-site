@@ -15,10 +15,10 @@ const PHONES = [
 ]
 const MENU = [
   { id: 'syrian', name: 'شاورما سورية', note: 'تخصص المحل — صلصة الثوم على الطريقة السورية', price: 250, offer: '5 بـ 1000 دج', img: 'media/Dhf149OgpCL-frame.webp' },
-  { id: 'meat', name: 'شاورما لحم محلي', note: 'لحم محلي على السيخ', price: 500, img: 'media/f3-10.webp' },
-  { id: 'mix', name: 'شاورما لحم ودجاج', note: 'الاثنين في ساندويتش واحد', price: 350, img: 'media/f3-15.webp' },
-  { id: 'whole', name: 'دجاج محمّر كامل', note: 'دجاجة كاملة محمّرة', price: 850, img: 'media/f1-10.webp' },
-  { id: 'grill', name: 'أطباق / دجاج مشوي', note: 'مشويات وأطباق اليوم', price: 450, img: 'media/Dg3H9PLxfyG-frame.webp' },
+  { id: 'meat', name: 'شاورما لحم محلي', note: 'لحم محلي على السيخ', price: 500, img: 'media/f1-15.webp' },
+  { id: 'mix', name: 'شاورما لحم ودجاج', note: 'الاثنين في ساندويتش واحد', price: 350, img: 'media/f1-20.webp' },
+  { id: 'whole', name: 'دجاج محمّر كامل', note: 'دجاجة كاملة محمّرة', price: 850, img: 'media/f3-20.webp' },
+  { id: 'grill', name: 'أطباق / دجاج مشوي', note: 'مشويات وأطباق اليوم', price: 450, img: 'media/f1-10.webp' },
 ]
 const GALLERY = ['f1-5','f1-15','f1-20','f3-5','f3-20','DfVJobmoJcH-frame','Dhf6qESg-PT-frame','f3-15']
 const lineTotal = (item, q) => item.id === 'syrian' ? Math.floor(q / 5) * 1000 + (q % 5) * 250 : q * item.price
