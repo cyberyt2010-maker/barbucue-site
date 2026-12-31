@@ -1,0 +1,1 @@
+{"name":"barbucue-react","private":true,"version":"1.0.0","type":"module","scripts":{"dev":"vite","build":"vite build","preview":"vite preview"},"dependencies":{"@number-flow/react":"^0.6.2","bezier-easing":"^3.2.0","motion":"^15.1.0","react":"^19.3.1","react-dom":"^19.3.1"},"devDependencies":{"@vitejs/plugin-react":"^6.4.0","playwright-core":"^1.66.1","vite":"^8.4.6"}}
